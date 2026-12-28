@@ -1,0 +1,13 @@
+{
+  "name": "12kk-softwares-downloads",
+  "version": "1.0.0",
+  "description": "12kk Softwares — portal de downloads (.exe) com area administrativa e logs de acesso em tempo real. Backend em Node.js puro, sem dependencias.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "private": true
+}
